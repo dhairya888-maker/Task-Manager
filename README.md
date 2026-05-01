@@ -36,9 +36,9 @@ This application helps users:
 
 ## 📂 Project Structure
 
+```bash
 ethara.ai-project/
-│
-├── client/                # Frontend (React + Vite)
+├── client/                 # Frontend (React + Vite)
 │   ├── dist/
 │   ├── public/
 │   ├── src/
@@ -47,10 +47,7 @@ ethara.ai-project/
 │   ├── vite.config.js
 │   └── tailwind.config.js
 │
-
-
-
-├── server/                # Backend (Node + Express)
+├── server/                 # Backend (Node + Express)
 │   ├── config/
 │   ├── controllers/
 │   ├── middleware/
@@ -62,8 +59,6 @@ ethara.ai-project/
 │   └── .env
 │
 └── README.md
-
----
 
 ## ✨ Features
 
