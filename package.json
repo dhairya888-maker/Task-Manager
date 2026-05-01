@@ -1,0 +1,15 @@
+{
+  "name": "ethara-team-task-manager",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Full-stack team task manager with React, Express, and MongoDB.",
+  "scripts": {
+    "build": "npm ci --prefix server && npm ci --prefix client && npm run build --prefix client",
+    "start": "npm start --prefix server",
+    "dev:client": "npm run dev --prefix client",
+    "dev:server": "npm start --prefix server"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
