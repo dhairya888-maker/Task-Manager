@@ -47,6 +47,9 @@ ethara.ai-project/
 │   ├── vite.config.js
 │   └── tailwind.config.js
 │
+
+
+
 ├── server/                # Backend (Node + Express)
 │   ├── config/
 │   ├── controllers/
