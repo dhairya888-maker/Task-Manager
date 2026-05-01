@@ -59,6 +59,9 @@ ethara.ai-project/
 │   └── .env
 │
 └── README.md
+```
+
+
 
 ## ✨ Features
 
